@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+/* Mood Themes */
+.mood-neutral {
+  background: #fdfbfb;
+  background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%); /* Clean White */
+  color: #333;
+}
+
+.mood-happy {
+  background: #f6d365;
+  background: linear-gradient(120deg, #f6d365 0%, #fda085 100%); /* Sunshine */
+  color: #5d4037;
+}
+
+.mood-sad {
+  background: #a1c4fd;
+  background: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%); /* Rainy Blue */
+  color: #1a237e;
+}
+
+.mood-angry {
+  background: #ff9a9e;
+  background: linear-gradient(120deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%); /* Intensity */
+  color: #3e000c;
+}
+
+.mood-surprised {
+  background: #a18cd1;
+  background: linear-gradient(120deg, #a18cd1 0%, #fbc2eb 100%); /* Mystery/Pop */
+  color: #2c003e;
+}
+
+.mood-disgusted {
+  background: #84fab0;
+  background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%); /* Sickly Green/Blue */
+  color: #1b5e20;
+}
+
+.mood-fearful {
+  background: #485563;
+  background: linear-gradient(120deg, #485563 0%, #29323c 100%); /* Dark/Scary */
+  color: #eceff1;
+}
+
+/* Base Layout for App Wrapper */
+.app-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

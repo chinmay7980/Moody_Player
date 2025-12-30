@@ -1,0 +1,62 @@
+/* Container handling */
+.mood-element {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Video Feed Styling */
+.user-video-feed {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 16/9;
+    border-radius: 2rem;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+/* Detect Button Styling */
+.mood-element button {
+    padding: 1rem 2.5rem;
+    border-radius: 50px; /* Pill shape */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    
+    /* Glassmorphism Button */
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    color: inherit; /* Inherit from dynamic theme text color */
+    transition: all 0.3s ease;
+}
+
+.mood-element button:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.mood-element button:active {
+    transform: scale(0.98);
+}
+
+/* Detected Expression Text */
+.mood-element h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+}
