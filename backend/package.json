@@ -11,6 +11,7 @@
   "description": "",
   "dependencies": {
     "@imagekit/nodejs": "^7.1.1",
+    "@mongodb-js/saslprep": "^1.4.4",
     "axios": "^1.13.2",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
